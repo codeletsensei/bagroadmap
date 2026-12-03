@@ -627,7 +627,7 @@ function flashItem(resultId) {
 
 async function itemClicked(item) {
   let itemId = item.items[0]
-  if (!itemId) {
+  if (typeof itemId === "undefined") {
     currentSelection = -1
     return
   }
