@@ -487,6 +487,14 @@ confirmed = [
     "style": "color:red; background-color:red; height:15px",
     "url": "https://forum.nexon.com/bluearchive-en/board_view?board=3217&thread=3584239"
   },{
+    "content": "EOS",
+    "start": "2026-12-08T02:00:00.000Z",
+    "end": "2026-12-08T07:00:00.000Z",
+    "group": "G Maint",
+    "subgroup": "",
+    "style": "color:red; background-color:red; height:15px",
+    "url": "https://forum.nexon.com/bluearchive-en/board_view?board=3217&thread=3596101"
+  },{
 //
 /// GASHA
 //
@@ -2667,6 +2675,20 @@ confirmed = [
     "subgroup": "Gacha",
     "style": "color:black; background-color:lightgrey"
   },{
+    "content": "Kokoro (New)",
+    "start": "2026-12-08T02:00:00.000Z",
+    "end": "2026-12-22T02:00:00.000Z",
+    "group": "G Gacha",
+    "subgroup": "Gacha",
+    "style": "color:black; background-color:lightgrey"
+  },{
+    "content": "Kotone (New)",
+    "start": "2026-12-08T02:00:00.000Z",
+    "end": "2026-12-22T02:00:00.000Z",
+    "group": "G Gacha",
+    "subgroup": "Gacha",
+    "style": "color:black; background-color:lightgrey"
+  },{
 //
 /// EVENTS
 //
@@ -3640,6 +3662,20 @@ confirmed = [
     "content": "[R] Pandemic Hazard",
     "start": "2026-11-24T02:00:00.000Z",
     "end": "2026-12-08T02:00:00.000Z",
+    "group": "G Event",
+    "subgroup": "",
+    "style": "color:black; background-color:yellow"
+  },{
+    "content": "DIVE into OCEAN!",
+    "start": "2026-12-08T02:00:00.000Z",
+    "end": "2026-12-22T02:00:00.000Z",
+    "group": "G Event",
+    "subgroup": "Main",
+    "style": "color:black; background-color:yellow"
+  },{
+    "content": "[MSa2] Vol.2 C1 (Odyssey): The Horizon in Your Eyes (Ep. 1 – 8)",
+    "start": "2026-12-08T02:00:00.000Z",
+    "end": "2026-12-22T02:00:00.000Z",
     "group": "G Event",
     "subgroup": "",
     "style": "color:black; background-color:yellow"
@@ -4929,6 +4965,24 @@ confirmed = [
     "season": 36,
     "subgroup": "GA",
     "style": "color:black; background-color:pink",
+  },{
+    "content": "[LBA] S30 Chokmah Blue (Blue atk)",
+    "boss": "Chokmah",
+    "start": "2026-12-09T02:00:00.000Z",
+    "end": "2027-01-04T19:00:00.000Z",
+    "group": "G Raid",
+    "season": 30,
+    "subgroup": "LBA",
+    "style": "color:white; background-color:blue",
+  },{
+    "content": "[TA] Perorodzilla Indoors (Blue atk)",
+    "boss": "Peroro",
+    "start": "2026-12-15T02:00:00.000Z",
+    "end": "2026-12-21T19:00:00.000Z",
+    "group": "G Raid",
+    "season": 92,
+    "subgroup": "TA",
+    "style": "color:white; background-color:blue",
   },{
 //
 /// CAMPAIGNS
@@ -6676,6 +6730,62 @@ confirmed = [
     "subgroup": "Campaign",
     "style": "color:black; background-color:lightgreen "
   },{
+    "content": "Lesson",
+    "start": "2026-12-07T19:00:00.000Z",
+    "end": "2026-12-14T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
+    "content": "Scrimm",
+    "start": "2026-12-07T19:00:00.000Z",
+    "end": "2026-12-14T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
+    "content": "Normal",
+    "start": "2026-12-14T19:00:00.000Z",
+    "end": "2026-12-18T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
+    "content": "Hard",
+    "start": "2026-12-18T19:00:00.000Z",
+    "end": "2026-12-21T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
+    "content": "Bounty",
+    "start": "2026-12-21T19:00:00.000Z",
+    "end": "2026-12-28T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
+    "content": "Comm",
+    "start": "2026-12-28T19:00:00.000Z",
+    "end": "2027-01-04T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
+    "content": "<b>XP</b>",
+    "start": "2026-12-11T19:00:00.000Z",
+    "end": "2026-12-13T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
+    "content": "<b>XP</b>",
+    "start": "2026-12-18T19:00:00.000Z",
+    "end": "2026-12-20T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
 //
 /// MISC
 //
@@ -8157,6 +8267,34 @@ confirmed = [
     "group": "G Other",
     "subgroup": "Other",
     "style": "color:black; background-color:lightgrey"
+  },{
+    "content": "[QoL] Bounty: Welfare elephs added. BD/TN/Artifacts redistributed to 5 maps (+2 from before). BD/TN drop rates slightly buffed.",
+    "start": "2026-12-08T07:00:00.000Z",
+    "end": "2026-12-22T02:00:00.000Z",
+    "group": "G Other",
+    "subgroup": "Other",
+    "style": "color:black; background-color:lightgrey"
+  },{
+    "content": "[Crafting] Furniture: Decafes: Toki (Battle) + Rio (Battle), Himari (Battle), Arisu (Battle), Kei",
+    "start": "2026-12-08T07:00:00.000Z",
+    "end": "2026-12-22T02:00:00.000Z",
+    "group": "G Other",
+    "subgroup": "Other",
+    "style": "color:black; background-color:lightblue"
+  },{
+    "content": "Odyssey BD/TNs added to crafting/selectors/lessons/bounty (Historic Mansion)",
+    "start": "2026-12-08T07:00:00.000Z",
+    "end": "2026-12-22T02:00:00.000Z",
+    "group": "G Other",
+    "subgroup": "Other",
+    "style": "color:black; background-color:lightblue"
+  },{
+    "content": "[QoL] Newfags: Borrow specific students for raids' gimmicks/attributes (up to hardcore/f24)",
+    "start": "2026-12-08T07:00:00.000Z",
+    "end": "2026-12-22T02:00:00.000Z",
+    "group": "G Other",
+    "subgroup": "Other",
+    "style": "color:black; background-color:lightblue"
   }
 ]
 
