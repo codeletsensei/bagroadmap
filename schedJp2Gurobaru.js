@@ -6441,7 +6441,7 @@ jpSched = [
 		"title": "[TA] Drumbarka Urban Blue+Red (Yellow atk)<br><br>G: 2027-01-12 02:00 Tue ~ 2027-01-18 18:59 Mon 7d (UTC y-m-d)<br>Jp: 2026-09-30 11:00 Wed ~ 2026-10-07 03:59 Wed 7d (JST y-m-d)",
 		"duration": "7d"
 	},{
-		"content": "[TA] Nightmare Train Indoors+Urban (Red atk)",
+		"content": "[TA] Nightmare Train Indoors+Urban Red (Red atk)",
 		"start": "2027-02-16T02:00",
 		"startJp": "2026-11-04T11:00",
 		"end": "2027-02-22T18:59",
@@ -6454,7 +6454,7 @@ jpSched = [
 		"terrain": "Indoors+Urban",
 		"endG": "2027-02-22T18:59",
 		"startG": "2027-02-16T02:00",
-		"title": "[TA] Nightmare Train Indoors+Urban (Red atk)<br><br>G: 2027-02-16 02:00 Tue ~ 2027-02-22 18:59 Mon 7d (UTC y-m-d)<br>Jp: 2026-11-04 11:00 Wed ~ 2026-11-11 03:59 Wed 7d (JST y-m-d)",
+		"title": "[TA] Nightmare Train Indoors+Urban Red (Red atk)<br><br>G: 2027-02-16 02:00 Tue ~ 2027-02-22 18:59 Mon 7d (UTC y-m-d)<br>Jp: 2026-11-04 11:00 Wed ~ 2026-11-11 03:59 Wed 7d (JST y-m-d)",
 		"duration": "7d"
 	},{
 		"content": "[TA] Hod Indoors Yellow (Blue atk)",
@@ -19528,8 +19528,8 @@ jpSched = [
 		"duration": "6h"
 	},{
 		"content": "[JFD] Defense Urban Red. Heal kakashi = weak dmg up. Taking dmg or receiving debuff = all allies atk up.",
-		"start": "2027-03-23T02:00",
-		"startJp": "2026-12-09T11:00",
+		"start": "2027-03-23T08:00",
+		"startJp": "2026-12-09T17:00",
 		"end": "2027-03-29T19:00",
 		"endJp": "2026-12-16T04:00",
 		"group": "J Raid",
@@ -19539,8 +19539,8 @@ jpSched = [
 		"boss": "Defense",
 		"terrain": "Urban",
 		"endG": "2027-03-29T19:00",
-		"startG": "2027-03-23T02:00",
-		"title": "[JFD] Defense Urban Red. Heal kakashi = weak dmg up. Taking dmg or receiving debuff = all allies atk up.<br><br>G: 2027-03-23 02:00 Tue ~ 2027-03-29 19:00 Mon 7d (UTC y-m-d)<br>Jp: 2026-12-09 11:00 Wed ~ 2026-12-16 04:00 Wed 7d (JST y-m-d)",
+		"startG": "2027-03-23T08:00",
+		"title": "[JFD] Defense Urban Red. Heal kakashi = weak dmg up. Taking dmg or receiving debuff = all allies atk up.<br><br>G: 2027-03-23 08:00 Tue ~ 2027-03-29 19:00 Mon 7d (UTC y-m-d)<br>Jp: 2026-12-09 17:00 Wed ~ 2026-12-16 04:00 Wed 7d (JST y-m-d)",
 		"duration": "7d"
 	},{
 		"content": "EOS",
@@ -19581,6 +19581,111 @@ jpSched = [
 		"endG": "2027-03-23T10:00",
 		"startG": "2027-03-09T10:00",
 		"title": "[Crafting] Furniture: Niko + Kurumi + Otogi, Kirino<br><br>G: 2027-03-09 10:00 Tue ~ 2027-03-23 10:00 Tue 15d (UTC y-m-d)<br>Jp: 2026-11-25 19:00 Wed ~ 2026-12-09 19:00 Wed 15d (JST y-m-d)",
+		"duration": "15d"
+	},{
+		"content": "EOS",
+		"start": "2027-03-23T02:00",
+		"startJp": "2026-12-09T11:00",
+		"end": "2027-03-23T08:00",
+		"endJp": "2026-12-09T17:00",
+		"group": "J Maint",
+		"subgroup": "",
+		"style": "color:red;background-color:red;height:15px",
+		"url": "https://bluearchive.jp/news/newsJump/720",
+		"endG": "2027-03-23T08:00",
+		"startG": "2027-03-23T02:00",
+		"title": "EOS<br><br>G: 2027-03-23 02:00 Tue ~ 2027-03-23 08:00 Tue 6h (UTC y-m-d)<br>Jp: 2026-12-09 11:00 Wed ~ 2026-12-09 17:00 Wed 6h (JST y-m-d)",
+		"duration": "6h"
+	},{
+		"content": "[Mini Story] 怪しい配送業者",
+		"start": "2027-03-30T02:00",
+		"startJp": "2026-12-16T11:00",
+		"end": "2027-04-06T10:00",
+		"endJp": "2026-12-23T19:00",
+		"group": "J Event",
+		"subgroup": "",
+		"style": "color:black;background-color:yellow",
+		"endG": "2027-04-06T10:00",
+		"startG": "2027-03-30T02:00",
+		"title": "[Mini Story] 怪しい配送業者<br><br>G: 2027-03-30 02:00 Tue ~ 2027-04-06 10:00 Tue 8d (UTC y-m-d)<br>Jp: 2026-12-16 11:00 Wed ~ 2026-12-23 19:00 Wed 8d (JST y-m-d)",
+		"duration": "8d"
+	},{
+		"content": "[R] Mahou Shoujo Heavy Caliber",
+		"start": "2027-03-23T08:00",
+		"startJp": "2026-12-09T17:00",
+		"end": "2027-04-06T10:00",
+		"endJp": "2026-12-23T19:00",
+		"group": "J Event",
+		"subgroup": "R",
+		"style": "color:black;background-color:yellow",
+		"endG": "2027-04-06T10:00",
+		"startG": "2027-03-23T08:00",
+		"title": "[R] Mahou Shoujo Heavy Caliber<br><br>G: 2027-03-23 08:00 Tue ~ 2027-04-06 10:00 Tue 15d (UTC y-m-d)<br>Jp: 2026-12-09 17:00 Wed ~ 2026-12-23 19:00 Wed 15d (JST y-m-d)",
+		"duration": "15d"
+	},{
+		"content": "Shimiko (Magical) (New)",
+		"start": "2027-03-23T08:00",
+		"startJp": "2026-12-09T17:00",
+		"end": "2027-04-06T10:00",
+		"endJp": "2026-12-23T19:00",
+		"group": "J Gacha",
+		"subgroup": "",
+		"style": "color:black;background-color:lightgrey",
+		"endG": "2027-04-06T10:00",
+		"startG": "2027-03-23T08:00",
+		"title": "Shimiko (Magical) (New)<br><br>G: 2027-03-23 08:00 Tue ~ 2027-04-06 10:00 Tue 15d (UTC y-m-d)<br>Jp: 2026-12-09 17:00 Wed ~ 2026-12-23 19:00 Wed 15d (JST y-m-d)",
+		"duration": "15d"
+	},{
+		"content": "Suzumi (Magical)",
+		"start": "2027-03-23T08:00",
+		"startJp": "2026-12-09T17:00",
+		"end": "2027-04-06T10:00",
+		"endJp": "2026-12-23T19:00",
+		"group": "J Gacha",
+		"subgroup": "",
+		"style": "color:black;background-color:lightgrey",
+		"endG": "2027-04-06T10:00",
+		"startG": "2027-03-23T08:00",
+		"title": "Suzumi (Magical)<br><br>G: 2027-03-23 08:00 Tue ~ 2027-04-06 10:00 Tue 15d (UTC y-m-d)<br>Jp: 2026-12-09 17:00 Wed ~ 2026-12-23 19:00 Wed 15d (JST y-m-d)",
+		"duration": "15d"
+	},{
+		"content": "Reisa (Magical)",
+		"start": "2027-03-23T08:00",
+		"startJp": "2026-12-09T17:00",
+		"end": "2027-04-06T10:00",
+		"endJp": "2026-12-23T19:00",
+		"group": "J Gacha",
+		"subgroup": "",
+		"style": "color:black;background-color:lightgrey",
+		"endG": "2027-04-06T10:00",
+		"startG": "2027-03-23T08:00",
+		"title": "Reisa (Magical)<br><br>G: 2027-03-23 08:00 Tue ~ 2027-04-06 10:00 Tue 15d (UTC y-m-d)<br>Jp: 2026-12-09 17:00 Wed ~ 2026-12-23 19:00 Wed 15d (JST y-m-d)",
+		"duration": "15d"
+	},{
+		"content": "Rabu (Welfare)",
+		"start": "2027-03-23T08:00",
+		"startJp": "2026-12-09T17:00",
+		"end": "2027-04-06T10:00",
+		"endJp": "2026-12-23T19:00",
+		"group": "J Gacha",
+		"subgroup": "",
+		"style": "color:black;background-color:lightgrey",
+		"endG": "2027-04-06T10:00",
+		"startG": "2027-03-23T08:00",
+		"title": "Rabu (Welfare)<br><br>G: 2027-03-23 08:00 Tue ~ 2027-04-06 10:00 Tue 15d (UTC y-m-d)<br>Jp: 2026-12-09 17:00 Wed ~ 2026-12-23 19:00 Wed 15d (JST y-m-d)",
+		"duration": "15d"
+	},{
+		"content": "Ui",
+		"start": "2027-03-23T08:00",
+		"startJp": "2026-12-09T17:00",
+		"end": "2027-04-06T10:00",
+		"endJp": "2026-12-23T19:00",
+		"group": "J Gacha",
+		"subgroup": "",
+		"style": "color:black;background-color:lightgrey",
+		"endG": "2027-04-06T10:00",
+		"startG": "2027-03-23T08:00",
+		"title": "Ui<br><br>G: 2027-03-23 08:00 Tue ~ 2027-04-06 10:00 Tue 15d (UTC y-m-d)<br>Jp: 2026-12-09 17:00 Wed ~ 2026-12-23 19:00 Wed 15d (JST y-m-d)",
 		"duration": "15d"
 	},{
 		"content": "<b>3x Comm </b>",
