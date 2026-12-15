@@ -8295,6 +8295,28 @@ confirmed = [
     "group": "G Other",
     "subgroup": "Other",
     "style": "color:black; background-color:lightblue"
+  },{
+    "content": "[Stream] ブルアカらいぶ！先生、よいお年を♪SP",
+    "start": "2026-12-19T10:00",
+    "end": "2026-12-21T10:00",
+    "group": "G Maint",
+    "subgroup": "Stream",
+    "style": "color:black;background-color:cyan",
+    "url": "https://www.youtube.com/watch?v=_nGkFQHZXMM",
+  },{
+    "content": "[Day1 Stream] (PachiPachi 5 hours in)",
+    "start": "2027-01-23T01:00",
+    "end": "2027-01-26T09:00",
+    "group": "G Maint",
+    "subgroup": "Stream",
+    "style": "color:black;background-color:cyan",
+  },{
+    "content": "[Day2 Stream] (PachiPachi 5 hours in)",
+    "start": "2027-01-24T01:00",
+    "end": "2027-01-27T09:00",
+    "group": "G Maint",
+    "subgroup": "Stream",
+    "style": "color:black;background-color:cyan",
   }
 ]
 
