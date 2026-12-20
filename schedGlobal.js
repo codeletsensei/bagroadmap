@@ -495,6 +495,13 @@ confirmed = [
     "style": "color:red; background-color:red; height:15px",
     "url": "https://forum.nexon.com/bluearchive-en/board_view?board=3217&thread=3596101"
   },{
+    "content": "EOS",
+    "start": "2026-12-22T02:00:00.000Z",
+    "end": "2026-12-22T06:00:00.000Z",
+    "group": "G Maint",
+    "subgroup": "",
+    "style": "color:red; background-color:red; height:15px",
+  },{
 //
 /// GASHA
 //
@@ -2689,6 +2696,41 @@ confirmed = [
     "subgroup": "Gacha",
     "style": "color:black; background-color:lightgrey"
   },{
+    "content": "Kasumi (Swimsuit) (New)",
+    "start": "2026-12-22T02:00:00.000Z",
+    "end": "2027-01-05T02:00:00.000Z",
+    "group": "G Gacha",
+    "subgroup": "Gacha",
+    "style": "color:black; background-color:lightgrey"
+  },{
+    "content": "Hasumi [L] (Swimsuit)",
+    "start": "2026-12-22T02:00:00.000Z",
+    "end": "2027-01-05T02:00:00.000Z",
+    "group": "G Gacha",
+    "subgroup": "Gacha",
+    "style": "color:black; background-color:lightgrey"
+  },{
+    "content": "Seia [L] (Swimsuit)",
+    "start": "2026-12-22T02:00:00.000Z",
+    "end": "2027-01-05T02:00:00.000Z",
+    "group": "G Gacha",
+    "subgroup": "Gacha",
+    "style": "color:black; background-color:lightgrey"
+  },{
+    "content": "Fubuki (Swimsuit)",
+    "start": "2026-12-22T02:00:00.000Z",
+    "end": "2027-01-05T02:00:00.000Z",
+    "group": "G Gacha",
+    "subgroup": "Gacha",
+    "style": "color:black; background-color:lightgrey"
+  },{
+    "content": "Moe (Swimsuit)",
+    "start": "2026-12-22T02:00:00.000Z",
+    "end": "2027-01-05T02:00:00.000Z",
+    "group": "G Gacha",
+    "subgroup": "Gacha",
+    "style": "color:black; background-color:lightgrey"
+  },{
 //
 /// EVENTS
 //
@@ -3673,9 +3715,23 @@ confirmed = [
     "subgroup": "Main",
     "style": "color:black; background-color:yellow"
   },{
-    "content": "[MSa2] Vol.2 C1 (Odyssey): The Horizon in Your Eyes (Ep. 1 – 8)",
+    "content": "[MSa2] Vol.2 C1 (Odyssey): The Horizon in Your Eyes P1 (Ep. 1 – 8)",
     "start": "2026-12-08T02:00:00.000Z",
     "end": "2026-12-22T02:00:00.000Z",
+    "group": "G Event",
+    "subgroup": "",
+    "style": "color:black; background-color:yellow"
+  },{
+    "content": "Summer Sky's Promise",
+    "start": "2026-12-22T02:00:00.000Z",
+    "end": "2027-01-05T02:00:00.000Z",
+    "group": "G Event",
+    "subgroup": "Main",
+    "style": "color:black; background-color:yellow"
+  },{
+    "content": "[MSa2] Vol.2 C1 (Odyssey): The Horizon in Your Eyes P2",
+    "start": "2026-12-22T02:00:00.000Z",
+    "end": "2027-01-05T02:00:00.000Z",
     "group": "G Event",
     "subgroup": "",
     "style": "color:black; background-color:yellow"
