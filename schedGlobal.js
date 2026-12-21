@@ -3736,8 +3736,22 @@ confirmed = [
     "subgroup": "Main",
     "style": "color:black; background-color:yellow"
   },{
-    "content": "[MSa2] Vol.2 C1 (Odyssey): The Horizon in Your Eyes P2",
+    "content": "[MSa2] Vol.2 C1 (Odyssey): The Horizon in Your Eyes P2 (Ep. 9 – 14)",
     "start": "2026-12-22T02:00:00.000Z",
+    "end": "2027-01-05T02:00:00.000Z",
+    "group": "G Event",
+    "subgroup": "",
+    "style": "color:black; background-color:yellow"
+  },{
+    "content": "[P] Say-Bing!",
+    "start": "2026-12-29T02:00:00.000Z",
+    "end": "2027-01-05T02:00:00.000Z",
+    "group": "G Event",
+    "subgroup": "",
+    "style": "color:black; background-color:yellow"
+  },{
+    "content": "[Mini Story] The Road to the Dragon Palace",
+    "start": "2026-12-29T02:00:00.000Z",
     "end": "2027-01-05T02:00:00.000Z",
     "group": "G Event",
     "subgroup": "",
@@ -5046,6 +5060,25 @@ confirmed = [
     "season": 92,
     "subgroup": "TA",
     "style": "color:white; background-color:blue",
+  },{
+    "content": "[JFD] Shooting Outdoors Blue. 2+ dps = cost recovery buff. Nero takes less EX dmg at or above 60% HP",
+    "boss": "Shooting",
+    "terrain": "Outdoors",
+    "start": "2026-12-22T02:00:00.000Z",
+    "end": "2026-12-28T19:00:00.000Z",
+    "group": "G Raid",
+    "season": 55,
+    "subgroup": "JFD",
+    "style": "color:white; background-color:blue",
+  },{
+    "content": "[GA] ShiroKuro Urban (Red+Blue TOR / Purple INS) (Yellow atk)",
+    "boss": "ShiroKuro",
+    "start": "2026-12-29T02:00:00.000Z",
+    "end": "2027-01-04T19:00:00.000Z",
+    "group": "G Raid",
+    "season": 37,
+    "subgroup": "GA",
+    "style": "color:black; background-color:pink",
   },{
 //
 /// CAMPAIGNS
@@ -8380,6 +8413,20 @@ confirmed = [
     "group": "G Maint",
     "subgroup": "Stream",
     "style": "color:black;background-color:cyan",
+  },{
+    "content": "[Bounty Shop] Welfare Elephs",
+    "start": "2026-12-31T07:00:00.000Z",
+    "end": "2027-01-05T02:00:00.000Z",
+    "group": "G Other",
+    "subgroup": "Other",
+    "style": "color:black; background-color:lightgrey"
+  },{
+    "content": "[Permit Shop] Iroha (Swimsuit), Ibuki (Swimsuit)",
+    "start": "2026-12-31T07:00:00.000Z",
+    "end": "2027-01-05T02:00:00.000Z",
+    "group": "G Other",
+    "subgroup": "Other",
+    "style": "color:black; background-color:lightgrey"
   }
 ]
 
