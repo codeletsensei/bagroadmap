@@ -2717,6 +2717,13 @@ confirmed = [
     "subgroup": "Gacha",
     "style": "color:black; background-color:lightgrey"
   },{
+    "content": "Ichika (Swimsuit) [Welfare]",
+    "start": "2026-12-22T02:00:00.000Z",
+    "end": "2027-01-05T02:00:00.000Z",
+    "group": "G Gacha",
+    "subgroup": "Gacha",
+    "style": "color:black; background-color:lightgrey"
+  },{
     "content": "Fubuki (Swimsuit)",
     "start": "2026-12-22T02:00:00.000Z",
     "end": "2027-01-05T02:00:00.000Z",
