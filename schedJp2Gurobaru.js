@@ -1,5 +1,20 @@
 jpSched = [
 	{
+		"content": "[Main] ENGAGE! ～The Mystery of Trinity Forest～",
+		"start": "2027-04-06T12:00",
+		"startJp": "2026-12-23T21:00",
+		"end": "2027-04-20T01:59",
+		"endJp": "2027-01-06T10:59",
+		"group": "J Event",
+		"subgroup": "Main",
+		"style": "color:black;background-color:yellow",
+		"jpName": "ENGAGE!　～トリニティ・フォレストに潜む謎～",
+		"url": "https://bluearchive.wiki/wiki/ENGAGE!_%EF%BD%9EThe_Mystery_of_Trinity_Forest%EF%BD%9E",
+		"endG": "2027-04-20T01:59",
+		"startG": "2027-04-06T12:00",
+		"title": "[Main] ENGAGE! ～The Mystery of Trinity Forest～<br><br>G: 2027-04-06 12:00 Tue ~ 2027-04-20 01:59 Tue 14d (UTC y-m-d)<br>Jp: 2026-12-23 21:00 Wed ~ 2027-01-06 10:59 Wed 14d (JST y-m-d)",
+		"duration": "14d"
+	},{
 		"content": "[R] Magical Girl Heavy Caliber ～Era's Ambition and the Right to Justice～",
 		"start": "2027-03-23T08:00",
 		"startJp": "2026-12-09T17:00",
@@ -8067,6 +8082,71 @@ jpSched = [
 		"startG": "2027-04-07T02:00",
 		"title": "[LBA] S34 Tiphareth Purple (Yellow atk)<br><br>G: 2027-04-07 02:00 Wed ~ 2027-05-03 18:59 Mon 27d (UTC y-m-d)<br>Jp: 2026-12-24 11:00 Thu ~ 2027-01-20 03:59 Wed 27d (JST y-m-d)",
 		"duration": "27d"
+	},{
+		"content": "<a target=\"_blank\" href=\"https://bluearchive.wiki/wiki/Takane\" title=\"Takane\">Takane</a>",
+		"start": "2027-04-20T02:00",
+		"startJp": "2027-01-06T11:00",
+		"end": "2027-05-04T01:59",
+		"endJp": "2027-01-20T10:59",
+		"group": "J Gacha",
+		"subgroup": "Gacha",
+		"style": "color:black;background-color:lightgrey",
+		"endG": "2027-05-04T01:59",
+		"startG": "2027-04-20T02:00",
+		"title": "<a target=\"_blank\" href=\"https://bluearchive.wiki/wiki/Takane\" title=\"Takane\">Takane</a><br><br>G: 2027-04-20 02:00 Tue ~ 2027-05-04 01:59 Tue 14d (UTC y-m-d)<br>Jp: 2027-01-06 11:00 Wed ~ 2027-01-20 10:59 Wed 14d (JST y-m-d)",
+		"duration": "14d"
+	},{
+		"content": "<a target=\"_blank\" href=\"https://bluearchive.wiki/wiki/Yakumo\" title=\"Yakumo\">Yakumo</a>",
+		"start": "2027-04-20T02:00",
+		"startJp": "2027-01-06T11:00",
+		"end": "2027-05-04T01:59",
+		"endJp": "2027-01-20T10:59",
+		"group": "J Gacha",
+		"subgroup": "Gacha",
+		"style": "color:black;background-color:lightgrey",
+		"endG": "2027-05-04T01:59",
+		"startG": "2027-04-20T02:00",
+		"title": "<a target=\"_blank\" href=\"https://bluearchive.wiki/wiki/Yakumo\" title=\"Yakumo\">Yakumo</a><br><br>G: 2027-04-20 02:00 Tue ~ 2027-05-04 01:59 Tue 14d (UTC y-m-d)<br>Jp: 2027-01-06 11:00 Wed ~ 2027-01-20 10:59 Wed 14d (JST y-m-d)",
+		"duration": "14d"
+	},{
+		"content": "<a target=\"_blank\" href=\"https://bluearchive.wiki/wiki/Marina\" title=\"Marina\">Marina</a>",
+		"start": "2027-04-20T02:00",
+		"startJp": "2027-01-06T11:00",
+		"end": "2027-05-04T01:59",
+		"endJp": "2027-01-20T10:59",
+		"group": "J Gacha",
+		"subgroup": "Gacha",
+		"style": "color:black;background-color:lightgrey",
+		"endG": "2027-05-04T01:59",
+		"startG": "2027-04-20T02:00",
+		"title": "<a target=\"_blank\" href=\"https://bluearchive.wiki/wiki/Marina\" title=\"Marina\">Marina</a><br><br>G: 2027-04-20 02:00 Tue ~ 2027-05-04 01:59 Tue 14d (UTC y-m-d)<br>Jp: 2027-01-06 11:00 Wed ~ 2027-01-20 10:59 Wed 14d (JST y-m-d)",
+		"duration": "14d"
+	},{
+		"content": "<a target=\"_blank\" href=\"https://bluearchive.wiki/wiki/Ikumi\" title=\"Ikumi\">Ikumi</a> (New)",
+		"start": "2027-04-06T12:00",
+		"startJp": "2026-12-23T21:00",
+		"end": "2027-04-20T01:59",
+		"endJp": "2027-01-06T10:59",
+		"group": "J Gacha",
+		"subgroup": "Gacha",
+		"style": "color:black;background-color:lightgrey",
+		"endG": "2027-04-20T01:59",
+		"startG": "2027-04-06T12:00",
+		"title": "<a target=\"_blank\" href=\"https://bluearchive.wiki/wiki/Ikumi\" title=\"Ikumi\">Ikumi</a> (New)<br><br>G: 2027-04-06 12:00 Tue ~ 2027-04-20 01:59 Tue 14d (UTC y-m-d)<br>Jp: 2026-12-23 21:00 Wed ~ 2027-01-06 10:59 Wed 14d (JST y-m-d)",
+		"duration": "14d"
+	},{
+		"content": "<a target=\"_blank\" href=\"https://bluearchive.wiki/wiki/Mami\" title=\"Mami\">Mami</a> (New)",
+		"start": "2027-04-06T12:00",
+		"startJp": "2026-12-23T21:00",
+		"end": "2027-04-20T01:59",
+		"endJp": "2027-01-06T10:59",
+		"group": "J Gacha",
+		"subgroup": "Gacha",
+		"style": "color:black;background-color:lightgrey",
+		"endG": "2027-04-20T01:59",
+		"startG": "2027-04-06T12:00",
+		"title": "<a target=\"_blank\" href=\"https://bluearchive.wiki/wiki/Mami\" title=\"Mami\">Mami</a> (New)<br><br>G: 2027-04-06 12:00 Tue ~ 2027-04-20 01:59 Tue 14d (UTC y-m-d)<br>Jp: 2026-12-23 21:00 Wed ~ 2027-01-06 10:59 Wed 14d (JST y-m-d)",
+		"duration": "14d"
 	},{
 		"content": "<a target=\"_blank\" href=\"https://bluearchive.wiki/wiki/Shimiko_(Magical)\" title=\"Shimiko (Magical)\">Shimiko (Magical)</a> (New)",
 		"start": "2027-03-23T08:00",
@@ -20058,32 +20138,6 @@ jpSched = [
 		"endG": "2027-04-20T02:00",
 		"startG": "2027-04-06T12:00",
 		"title": "[Crafting] 氷河を秘めし冷蔵庫<br><br>G: 2027-04-06 12:00 Tue ~ 2027-04-20 02:00 Tue 14d (UTC y-m-d)<br>Jp: 2026-12-23 21:00 Wed ~ 2027-01-06 11:00 Wed 14d (JST y-m-d)",
-		"duration": "14d"
-	},{
-		"content": "Mami (New)",
-		"start": "2027-04-06T12:00",
-		"startJp": "2026-12-23T21:00",
-		"end": "2027-04-20T02:00",
-		"endJp": "2027-01-06T11:00",
-		"group": "J Gacha",
-		"subgroup": "",
-		"style": "color:black;background-color:lightgrey",
-		"endG": "2027-04-20T02:00",
-		"startG": "2027-04-06T12:00",
-		"title": "Mami (New)<br><br>G: 2027-04-06 12:00 Tue ~ 2027-04-20 02:00 Tue 14d (UTC y-m-d)<br>Jp: 2026-12-23 21:00 Wed ~ 2027-01-06 11:00 Wed 14d (JST y-m-d)",
-		"duration": "14d"
-	},{
-		"content": "Ikumi (New)",
-		"start": "2027-04-06T12:00",
-		"startJp": "2026-12-23T21:00",
-		"end": "2027-04-20T02:00",
-		"endJp": "2027-01-06T11:00",
-		"group": "J Gacha",
-		"subgroup": "",
-		"style": "color:black;background-color:lightgrey",
-		"endG": "2027-04-20T02:00",
-		"startG": "2027-04-06T12:00",
-		"title": "Ikumi (New)<br><br>G: 2027-04-06 12:00 Tue ~ 2027-04-20 02:00 Tue 14d (UTC y-m-d)<br>Jp: 2026-12-23 21:00 Wed ~ 2027-01-06 11:00 Wed 14d (JST y-m-d)",
 		"duration": "14d"
 	},{
 		"content": "[RR] Wakamo, Hoshino (Swimsuit + Battle), Mika, Hanako (Swimsuit), Hina (Dress), Shiroko Terror",
