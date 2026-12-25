@@ -8440,6 +8440,7 @@ coupons = {
   "2026-10-09 02:00": [ "KIRAKIRAERIKA" ],
   "2026-11-09 03:00": [ "HANAWOTADOTTE", "MAGICALPUMPKIN" ],
   "2026-11-24 03:00": [ "5YEARSWITHSENSEI" ],
+  "2026-12-31 02:59": [ "SNOWYTEAPARTY26" ],
 }
 
 /// get the time when any future maintenance ends
