@@ -6882,6 +6882,55 @@ confirmed = [
     "subgroup": "Campaign",
     "style": "color:black; background-color:lightgreen "
   },{
+    "content": "Bounty",
+    "start": "2027-01-04T19:00:00.000Z",
+    "end": "2027-01-11T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
+    "content": "Comm",
+    "start": "2027-01-11T19:00:00.000Z",
+    "end": "2027-01-18T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
+    "content": "Scrimm",
+    "start": "2027-01-18T19:00:00.000Z",
+    "end": "2027-01-25T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
+    "content": "Lesson",
+    "start": "2027-01-18T19:00:00.000Z",
+    "end": "2027-01-25T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
+    "content": "Normal",
+    "start": "2027-01-25T19:00:00.000Z",
+    "end": "2027-02-01T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
+    "content": "<b>XP</b>",
+    "start": "2027-01-08T19:00:00.000Z",
+    "end": "2027-01-10T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
+    "content": "<b>XP</b>",
+    "start": "2027-01-15T19:00:00.000Z",
+    "end": "2027-01-17T19:00:00.000Z",
+    "group": "G Camp",
+    "subgroup": "Campaign",
+    "style": "color:black; background-color:lightgreen "
+  },{
 //
 /// MISC
 //
