@@ -501,6 +501,7 @@ confirmed = [
     "group": "G Maint",
     "subgroup": "",
     "style": "color:red; background-color:red; height:15px",
+    "url": "https://forum.nexon.com/bluearchive-en/board_view?board=3217&thread=3606189"
   },{
 //
 /// GASHA
@@ -5077,6 +5078,34 @@ confirmed = [
     "end": "2027-01-04T19:00:00.000Z",
     "group": "G Raid",
     "season": 37,
+    "subgroup": "GA",
+    "style": "color:black; background-color:pink",
+  },{
+    "content": "[TA] Drumbarka Urban Blue+Red (Yellow atk)",
+    "boss": "Drumbarka",
+    "start": "2027-01-12T02:00:00.000Z",
+    "end": "2027-01-18T19:00:00.000Z",
+    "group": "G Raid",
+    "season": 93,
+    "subgroup": "TA",
+    "style": "color:black; background-color:lightgrey",
+  },{
+    "content": "[JFD] Escort Urban Yellow. Atk Buff ∝ # of shielded allies. Enemies take more dmg after 20 EX hits.",
+    "boss": "Escort",
+    "terrain": "Urban",
+    "start": "2027-01-19T02:00:00.000Z",
+    "end": "2027-01-25T19:00:00.000Z",
+    "group": "G Raid",
+    "season": 56,
+    "subgroup": "JFD",
+    "style": "color:black; background-color:yellow",
+  },{
+    "content": "[GA] Geburah Outdoors (Red+Blue TOR / Yellow INS) (Blue atk)",
+    "boss": "Geburah",
+    "start": "2027-01-26T02:00:00.000Z",
+    "end": "2027-02-01T19:00:00.000Z",
+    "group": "G Raid",
+    "season": 38,
     "subgroup": "GA",
     "style": "color:black; background-color:pink",
   },{
